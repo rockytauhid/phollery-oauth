@@ -1,10 +1,10 @@
-# Photo Dream OAuth Redirect Helper
+# Phollery OAuth Redirect Helper
 
-Static, client-side OAuth 2.0 redirect helper for **Photo Dream** (Android TV screensaver & gallery).
+Static, client-side OAuth 2.0 redirect helper for **Phollery** (Android TV screensaver & gallery).
 
 ## Why this exists
 
-Google OAuth 2.0 does not allow redirecting directly to private local-network IP addresses (`192.168.x.x` / `10.x.x.x`). When signing in to Google Drive from your phone via Photo Dream's QR code pairing flow, Google redirects to `oauth-google.html`, which runs entirely in your phone's browser and hands the one-time authorization code back to your TV on the same Wi-Fi network.
+Google OAuth 2.0 does not allow redirecting directly to private local-network IP addresses (`192.168.x.x` / `10.x.x.x`). When signing in to Google Drive from your phone via Phollery's QR code pairing flow, Google redirects to `oauth-google.html`, which runs entirely in your phone's browser and hands the one-time authorization code back to your TV on the same Wi-Fi network.
 
 ## Privacy & Security
 
@@ -16,4 +16,4 @@ Google OAuth 2.0 does not allow redirecting directly to private local-network IP
 
 Once GitHub Pages is enabled (`main` branch, `/ (root)`):
 
-- Redirect URI: `https://rockytauhid.github.io/photo-dream-oauth/oauth-google.html`
+- Redirect URI: `https://rockytauhid.github.io/phollery-oauth/oauth-google.html`

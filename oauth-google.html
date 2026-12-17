@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Photo Dream · Google Drive Sign-In</title>
+  <title>Phollery · Google Drive Sign-In</title>
   <style>
     *,*::before,*::after{box-sizing:border-box}
     body{font-family:-apple-system,system-ui,sans-serif;background:#0E1220;color:#F2F4FA;margin:0;padding:24px 16px;min-height:100vh;display:flex;justify-content:center;align-items:flex-start;line-height:1.45}
@@ -20,7 +20,7 @@
 </head>
 <body>
   <main class="card">
-    <div class="brand">Photo Dream</div>
+    <div class="brand">Phollery</div>
     <h1 id="title">Returning to your TV…</h1>
     <p id="message">Passing your Google sign-in code back to your TV on your local Wi-Fi.</p>
     <a id="return-btn" class="btn hidden" href="#">Return to TV setup</a>
@@ -90,7 +90,7 @@
       }
 
       titleEl.textContent = 'Copy this code to your TV';
-      msgEl.textContent = 'Return to the Photo Dream TV pairing page and paste this authorization code:';
+      msgEl.textContent = 'Return to the Phollery TV pairing page and paste this authorization code:';
       codeText.textContent = code;
       manualBox.classList.remove('hidden');
       copyBtn.addEventListener('click', function () {
